@@ -1,0 +1,8 @@
+{
+  "name": "BichoCR7: Toxicología de Alimentos",
+  "description": "Un juego educativo de penales sobre enzimas, aflatoxinas y toxicología de alimentos con el Bicho CR7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
